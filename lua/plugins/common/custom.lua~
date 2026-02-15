@@ -1,0 +1,13 @@
+return {
+  { "monaqa/dial.nvim" },
+  { "ggandor/flit.nvim" },
+  { "folke/lazy.nvim" },
+  { "ggandor/leap.nvim" },
+  { "nvim-mini/mini.ai", version = false },
+  { "nvim-mini/mini.comment", version = false },
+  { "nvim-mini/mini.move", version = false },
+  { "nvim-mini/mini.pairs", version = false },
+  { "JoosepAlviste/nvim-ts-context-commentstring" },
+  { "tpope/vim-repeat" }
+}
+
